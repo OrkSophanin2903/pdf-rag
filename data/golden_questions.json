@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What does the Exploratory Data Analysis (EDA) step of the final project require students to do?",
+    "answer": "Explore and visualize the data, and identify patterns, trends, and key insights.",
+    "source": "Final Project.pdf",
+    "pages": [1]
+  },
+  {
+    "question": "Why is BERT impractical for semantic similarity search over large sentence collections?",
+    "answer": "Finding the most similar pair in a collection of 10,000 sentences requires about 50 million inference computations, roughly 65 hours, with BERT.",
+    "source": "Sentence-BERT- Sentence Embeddings using Siamese BERT-Networks.pdf",
+    "pages": [0, 1]
+  },
+  {
+    "question": "What three quality aspects does Ragas evaluate?",
+    "answer": "Faithfulness (the answer is grounded in the given context), answer relevance (the answer addresses the actual question), and context relevance (the retrieved context is focused, with little irrelevant information).",
+    "source": "Ragas- Automated Evaluation of Retrieval Augmented Generation.pdf",
+    "pages": [2]
+  },
+  {
+    "question": "What are the two RAG model formulations proposed in the paper?",
+    "answer": "RAG-Sequence, which conditions on the same retrieved passage across the whole generated sequence, and RAG-Token, which can use a different passage per token.",
+    "source": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf",
+    "pages": [0, 2]
+  },
+  {
+    "question": "What context length does nomic-embed-text-v1 support, and under what license was it released?",
+    "answer": "It supports an 8192 context length, and the training code and model weights were released under the Apache 2.0 license.",
+    "source": "Nomic Embed- Training a Reproducible Long Context Text Embedder.pdf",
+    "pages": [0]
+  }
+]
